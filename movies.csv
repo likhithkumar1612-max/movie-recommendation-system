@@ -1,0 +1,31 @@
+movie_id,title,genres,description
+1,The Matrix,Action Sci-Fi,A hacker discovers reality is a simulation and joins a rebellion against machines
+2,Inception,Action Sci-Fi Thriller,A thief who steals secrets through dream-sharing technology is given a chance at redemption
+3,Interstellar,Sci-Fi Drama Adventure,A team of explorers travel through a wormhole in space to save humanity
+4,The Dark Knight,Action Crime Drama,Batman faces the Joker a criminal mastermind who wants to plunge Gotham into chaos
+5,Pulp Fiction,Crime Drama,The lives of two mob hitmen a boxer and others intertwine in violent Los Angeles stories
+6,Forrest Gump,Drama Romance,A slow-witted man recounts his extraordinary life story to strangers on a park bench
+7,The Shawshank Redemption,Drama,Two imprisoned men bond over years finding solace and eventual redemption
+8,Titanic,Romance Drama,A young couple falls in love aboard the ill-fated RMS Titanic
+9,The Notebook,Romance Drama,A poor man falls for a rich woman and their love spans decades
+10,La La Land,Romance Musical Drama,A jazz musician and an aspiring actress fall in love while pursuing their dreams in LA
+11,Toy Story,Animation Family Comedy,Toys come to life and go on adventures when their owner is not around
+12,Finding Nemo,Animation Family Adventure,A clownfish searches the ocean to find his missing son
+13,Shrek,Animation Family Comedy,An ogre goes on a quest to rescue a princess and save his swamp
+14,The Avengers,Action Adventure Sci-Fi,Earth's mightiest heroes team up to stop an alien invasion
+15,Guardians of the Galaxy,Action Comedy Sci-Fi,A group of misfit criminals band together to save the galaxy
+16,Superbad,Comedy,Two high school friends try to make the most of their final days before graduation
+17,Bridesmaids,Comedy Romance,A maid of honor deals with rivalry and chaos while planning her friend's wedding
+18,The Hangover,Comedy,Three friends try to piece together what happened after a wild bachelor party
+19,Get Out,Horror Thriller Mystery,A young man uncovers a disturbing secret when visiting his girlfriend's family
+20,A Quiet Place,Horror Thriller Sci-Fi,A family must live in silence to avoid creatures that hunt by sound
+21,The Conjuring,Horror Mystery,Paranormal investigators help a family terrorized by a dark presence in their home
+22,Se7en,Crime Thriller Mystery,Two detectives hunt a serial killer who uses the seven deadly sins as motives
+23,Gone Girl,Thriller Mystery Drama,A man becomes a suspect when his wife mysteriously disappears
+24,Shutter Island,Thriller Mystery Drama,A U.S. Marshal investigates a psychiatric facility and uncovers disturbing secrets
+25,Whiplash,Drama Music,A young drummer's ambition is pushed to the limit by an abusive music instructor
+26,The Social Network,Drama Biography,The story of the founding of Facebook and the legal battles that followed
+27,The Wolf of Wall Street,Comedy Crime Drama,A stockbroker's rise and fall amid corruption fraud and excess on Wall Street
+28,Mad Max Fury Road,Action Adventure Sci-Fi,A woman rebels against a tyrannical ruler in a post-apocalyptic wasteland
+29,John Wick,Action Crime Thriller,A retired hitman seeks vengeance against those who wronged him
+30,Coco,Animation Family Fantasy,A boy journeys into the Land of the Dead to uncover his family's musical history
